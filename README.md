@@ -23,7 +23,7 @@ Tools & Technologies
 - Python
 - Pandas
 - NumPy
-- Matplotlib
+- Matplotlib 
 - Google Colab
 
 Key Analysis
